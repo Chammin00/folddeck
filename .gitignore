@@ -1,0 +1,15 @@
+android-app/.gradle/
+android-app/.kotlin/
+android-app/**/build/
+android-app/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+*.log
+exports/
+scratch/
+.DS_Store
+Thumbs.db
